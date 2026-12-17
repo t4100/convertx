@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A convertx application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/convertx %u
+Terminal=false
+Type=Application
+Icon=convertx
+Categories=Utility;
+StartupWMClass=convertx
+
+ 
